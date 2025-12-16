@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cpp-pod
+spec:
+  containers:
+  - name: cpp-container
+    image: yourusername/cpp-server:v1
+    ports:
+    - containerPort: 8080
